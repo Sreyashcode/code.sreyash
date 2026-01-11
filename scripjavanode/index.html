@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium To-Do</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Phosphor Icons for premium icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+            <p class="date-display" id="dateDisplay"></p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="todoInput" placeholder="What needs to be done?" autocomplete="off">
+            <button id="addBtn">
+                <i class="ph ph-plus"></i>
+            </button>
+        </div>
+
+        <ul class="todo-list" id="todoList">
+            <!-- Tasks will be added here dynamically -->
+        </ul>
+        
+        <div class="empty-state" id="emptyState">
+            <i class="ph ph-clipboard-text"></i>
+            <p>No tasks yet. Add one above!</p>
+        </div>
+
+        <footer>
+            <span id="taskCount">0 tasks remaining</span>
+            <button id="clearCompleted" class="text-btn">Clear Completed</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
